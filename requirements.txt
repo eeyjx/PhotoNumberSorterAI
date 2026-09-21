@@ -1,0 +1,11 @@
+# PaddlePaddle is installed separately by setup_windows.bat from the official CPU wheel index.
+paddleocr>=3.7,<4
+Pillow>=10.2
+pillow-heif>=0.18
+numpy>=1.26,<3
+opencv-python>=4.8
+rapidocr>=3.8
+onnxruntime>=1.18
+# Modern Bootstrap-inspired Tk interface. Pinned to the stable 1.x API used by this project.
+ttkbootstrap==1.20.4
+pyinstaller>=6.10
