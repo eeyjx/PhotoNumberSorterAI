@@ -45,6 +45,16 @@ group,code
 
 `group` 为目标文件夹名称，`code` 为人工核查过的编号。建议保存为 UTF-8 CSV，并在表格软件中将编号列设为文本，避免丢失前导零。可使用仓库中的 `编号映射_模板.csv`，也可在程序中点击“生成模板”。
 
+### 新功能 · 编号映射生成器
+
+[AI Mapping Generator](Mapping_Generator/) 是一个独立的 Windows 工具。它可以对 ZIP 中的表单照片、单张表单照片、裁剪好的编号图片或实拍挂牌进行 OCR，生成编号候选供人工复核，并检查同一编号是否被分到多个组。
+
+1. 进入 `Mapping_Generator` 目录，首次使用时运行 `setup_windows.bat` 安装依赖，再运行 `run_windows.bat` 启动。
+2. 新建项目并导入图片，核对识别结果和分组，处理跨组冲突。
+3. 点击“导出正式 CSV”，再将生成的 `编号映射.csv`（`group,code`）导入照片分类器。
+
+默认识别在本机运行。可选的“云端复核此裁剪”需配置 `OPENAI_API_KEY`，并在确认后将当前裁剪图发送至 OpenAI API。
+
 ### 使用步骤
 
 1. 点击“选择并导入”，加载人工核查后的分类 CSV。
@@ -120,6 +130,16 @@ group,code
 ```
 
 `group` is the destination folder and `code` is the verified identifier. Save as UTF-8 CSV and treat identifier columns as text in spreadsheet software to preserve leading zeros. Use the included `编号映射_模板.csv`, or click **Create Template** in the application.
+
+### New feature · AI Mapping Generator
+
+[AI Mapping Generator](Mapping_Generator/) is a standalone Windows tool. It uses OCR on form photos in ZIP archives, individual form photos, cropped identifier images, or equipment tag photos. It suggests identifiers for manual review and flags identifiers assigned to multiple groups.
+
+1. Open the `Mapping_Generator` directory. Run `setup_windows.bat` to install dependencies on first use, then run `run_windows.bat`.
+2. Create a project, import images, review the suggested identifiers and groups, and resolve conflicts.
+3. Click **Export verified CSV**, then import the resulting `编号映射.csv` (`group,code`) into the photo sorter.
+
+Recognition runs locally by default. The optional **Cloud review cell** action requires `OPENAI_API_KEY` and sends the selected crop to the OpenAI API after confirmation.
 
 ### Workflow
 

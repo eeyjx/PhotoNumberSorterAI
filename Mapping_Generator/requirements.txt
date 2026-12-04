@@ -1,0 +1,14 @@
+# Keep OCR APIs stable. The installer selects a compatible torch/torchvision pair.
+transformers==4.55.4
+rapidocr==3.4.5
+numpy>=1.26,<2; python_version < "3.13"
+numpy>=2.1,<2.3; python_version == "3.13"
+numpy>=2.3.3,<3; python_version >= "3.14"
+opencv-python-headless>=4.8,<4.12; python_version < "3.14"
+opencv-python-headless>=4.13,<5; python_version >= "3.14"
+Pillow>=10.2,<13; python_version < "3.14"
+Pillow>=12,<13; python_version >= "3.14"
+pillow-heif>=0.18,<2
+onnxruntime>=1.19,<2; python_version < "3.14"
+onnxruntime>=1.23.2,<2; python_version >= "3.14"
+pyinstaller>=6.20,<7
